@@ -31,7 +31,7 @@ def solve_n_queens(n):
     backtrack(0)
     return solutions
 
-n = 4
+n = 4=3
 solutions = solve_n_queens(n)
 print(len(solutions))
 print(f"Out of {len(solutions)} solution one is following ")
